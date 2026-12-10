@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vuforia_studio": {
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": ["C:\\Pfad\\zu\\Vuforia-MCP\\dist\\server.js"]
+    }
+  }
+}
